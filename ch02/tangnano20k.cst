@@ -1,0 +1,28 @@
+// tangnano20k.cst - Project 2 on the Tang Nano 20K.
+IO_LOC  "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// On-board LEDs (active low), same pins as Project 1
+IO_LOC "led_n[0]" 15;
+IO_LOC "led_n[1]" 16;
+IO_LOC "led_n[2]" 17;
+IO_LOC "led_n[3]" 18;
+IO_LOC "led_n[4]" 19;
+IO_LOC "led_n[5]" 20;
+
+// External digit: replace each <pin> with a free header pin from the
+// Sipeed pinout for your board revision. Wire via 330 ohm resistors.
+IO_LOC "seg[0]" <pin>;   // segment a
+IO_LOC "seg[1]" <pin>;   // segment b
+IO_LOC "seg[2]" <pin>;   // segment c
+IO_LOC "seg[3]" <pin>;   // segment d
+IO_LOC "seg[4]" <pin>;   // segment e
+IO_LOC "seg[5]" <pin>;   // segment f
+IO_LOC "seg[6]" <pin>;   // segment g
+IO_PORT "seg[0]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_PORT "seg[1]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_PORT "seg[2]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_PORT "seg[3]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_PORT "seg[4]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_PORT "seg[5]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_PORT "seg[6]" IO_TYPE=LVCMOS33 DRIVE=8;

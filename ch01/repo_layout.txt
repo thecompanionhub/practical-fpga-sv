@@ -1,0 +1,16 @@
+practical-fpga-sv/
+|-- README.md              what is here and how to run it
+|-- LICENSE                MIT license for all the code
+|-- versions.txt           tool versions the code was last tested with
+|-- Makefile               make runs every chapter's tests
+|-- scripts/               check_versions.sh and shared build scripts
+|-- .github/workflows/     continuous integration (Chapter 14)
+|-- ch01/ ... ch17/        one self-contained folder per chapter:
+|   |-- *.sv               design files and testbenches (tb_*.sv)
+|   |-- basys3.xdc         constraints for the Basys 3
+|   |-- tangnano20k.cst    constraints for the Tang Nano 20K
+|   |-- build_open.sh      Tang Nano build, where a chapter has one
+|   `-- Makefile           make runs the chapter's tests
+`-- ch18/                  the capstone, in subfolders:
+    |-- rtl/  fw/  board/  the system, its firmware, the board files
+    `-- sim/  tests/  isa/ testbench, cocotb tests, RISC-V ISA tests
