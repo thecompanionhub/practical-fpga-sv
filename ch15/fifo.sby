@@ -1,0 +1,40 @@
+# fifo.sby - Project 15: prove that fifo_sync never overflows or
+# underflows, and that its flags always agree with its count.
+#   sby -f fifo.sby                all tasks
+#   sby -f fifo.sby prove          one task
+# Tasks ending in _bug use fifo_sync_bug.sv, which has the overflow check
+# removed; they are expected to FAIL (except one, which shows a limit).
+# Tasks ending in _512 use a 512-entry FIFO instead of a 4-entry one.
+[tasks]
+bmc
+cover
+prove
+prove_512       prove big
+bmc_bug         bmc bug
+bmc_bug_512     bmc bug big
+prove_bug_512   prove bug big
+
+[options]
+bmc:   mode bmc
+bmc:   depth 30
+cover: mode cover
+cover: depth 30
+prove: mode prove
+prove: depth 4
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv ram_sdp.sv
+bug:  read -formal -sv fifo_sync_bug.sv
+~bug: read -formal -sv fifo_sync.sv
+read -formal -sv fifo_formal.sv
+big:  chparam -set AW 9 fifo_formal
+prep -top fifo_formal
+
+[files]
+ram_sdp.sv
+fifo_sync.sv
+fifo_sync_bug.sv
+fifo_formal.sv

@@ -1,0 +1,23 @@
+// tangnano20k.cst - Project 10: clock, S1, LEDs and the Pmod ACL2.
+// The board has no Pmod socket. Wire the ACL2's pins 1-4 (CS, MOSI, MISO,
+// SCLK) and its 3.3 V and GND to free header pins, and put those pin
+// numbers in place of the <pin> marks below. Check the Tang Nano 20K
+// pinout from Sipeed for pins that are free on your board.
+IO_LOC  "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "btn_s1" 88;
+IO_PORT "btn_s1" IO_TYPE=LVCMOS33;
+IO_LOC "led_n[0]" 15;
+IO_LOC "led_n[1]" 16;
+IO_LOC "led_n[2]" 17;
+IO_LOC "led_n[3]" 18;
+IO_LOC "led_n[4]" 19;
+IO_LOC "led_n[5]" 20;
+IO_LOC  "acl_cs_n" <pin>;
+IO_LOC  "acl_mosi" <pin>;
+IO_LOC  "acl_miso" <pin>;
+IO_LOC  "acl_sclk" <pin>;
+IO_PORT "acl_cs_n" IO_TYPE=LVCMOS33;
+IO_PORT "acl_mosi" IO_TYPE=LVCMOS33;
+IO_PORT "acl_miso" IO_TYPE=LVCMOS33;
+IO_PORT "acl_sclk" IO_TYPE=LVCMOS33;
