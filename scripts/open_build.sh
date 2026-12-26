@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # open_build.sh - Tang Nano 20K bitstream with the open flow, used by the
 # chapter Makefiles. Run from a chapter folder:
-#   ../scripts/open_build.sh TOP CST MHZ file1.sv file2.sv ...
+#   bash ../scripts/open_build.sh TOP CST MHZ file1.sv file2.sv ...
 # Writes build/open/top.fs and the place-and-route log.
 set -euo pipefail
 TOP=$1; CST=$2; MHZ=$3; shift 3

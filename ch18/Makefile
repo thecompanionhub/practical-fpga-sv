@@ -16,7 +16,7 @@ all: lint fw/firmware.hex
 	pytest -v tests/run_tests.py
 	$(SIM) | tee build/run.log
 	grep -q "^EXIT 0" build/run.log
-	isa/run_isa.sh
+	bash isa/run_isa.sh
 	@echo "ALL CHAPTER 18 TESTS PASSED"
 
 fw/firmware.hex: $(wildcard fw/*.c fw/*.h fw/*.S fw/*.ld)

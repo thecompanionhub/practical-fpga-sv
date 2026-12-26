@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # check_versions.sh - compare the tools on this machine with versions.txt.
-# Run from the repository's top level:  ./scripts/check_versions.sh
+# Run from the repository's top level:  bash scripts/check_versions.sh
 # A different version is not an error; it tells you where to look first.
 cd "$(dirname "$0")/.."
 

@@ -17,7 +17,7 @@ $(SIMS):
 
 build/ratios.log: gray_pkg.sv async_fifo.sv tb_async_fifo.sv run_ratios.sh
 	@mkdir -p build
-	./run_ratios.sh 12 > $@
+	bash run_ratios.sh 12 > $@
 
 clean:
 	rm -rf build

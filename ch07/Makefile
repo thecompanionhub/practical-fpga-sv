@@ -14,7 +14,7 @@ sim:
 
 ifeq ($(BOARD),tangnano20k)
 bit:
-	./build_open.sh $(MODE)
+	bash build_open.sh $(MODE)
 prog:
 	openFPGALoader -b tangnano20k build/open/top.fs
 else

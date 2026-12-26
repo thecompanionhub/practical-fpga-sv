@@ -14,7 +14,7 @@ prog:
 	openFPGALoader -b basys3 build/vivado/top_basys3.bit
 else ifeq ($(BOARD),tangnano20k)
 bit:
-	$(SCRIPTS)open_build.sh top_tangnano20k $(CST) $(TANG_MHZ) \
+	bash $(SCRIPTS)open_build.sh top_tangnano20k $(CST) $(TANG_MHZ) \
 	  $(TANG_SRC)
 prog:
 	openFPGALoader -b tangnano20k build/open/top.fs

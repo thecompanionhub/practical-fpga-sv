@@ -14,6 +14,6 @@ ch%:
 	$(MAKE) -C $@
 
 versions:
-	./scripts/check_versions.sh
+	bash scripts/check_versions.sh
 
 .PHONY: all versions

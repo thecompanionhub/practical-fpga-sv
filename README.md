@@ -11,7 +11,7 @@ need.
 ```
 git clone https://github.com/thecompanionhub/practical-fpga-sv.git
 cd practical-fpga-sv
-./scripts/check_versions.sh     # compare your tools with versions.txt
+bash scripts/check_versions.sh     # compare your tools with versions.txt
 make -C ch01                    # run one chapter's tests
 make                            # run every chapter's tests
 ```
@@ -61,7 +61,7 @@ Every project builds for two boards:
 - Chapters 2, 5 and 10 use external parts on Tang Nano 20K header pins, so
   their `tangnano20k.cst` has `<pin>` marks. Fill them in on a copy and build
   with `make bit BOARD=tangnano20k CST=my_pins.cst` (Chapter 10:
-  `CST=my_pins.cst ./build_open.sh`).
+  `CST=my_pins.cst bash build_open.sh`).
 
 Appendix B of the book explains how to port the projects to the Arty A7,
 Nexys A7, DE10-Lite, iCEBreaker and Spartan UltraScale+ SCU35 boards.
