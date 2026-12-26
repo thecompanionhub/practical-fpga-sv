@@ -9,7 +9,7 @@ need.
 ## Quick start
 
 ```
-git clone [repository URL] practical-fpga-sv
+git clone https://github.com/thecompanionhub/practical-fpga-sv.git
 cd practical-fpga-sv
 ./scripts/check_versions.sh     # compare your tools with versions.txt
 make -C ch01                    # run one chapter's tests

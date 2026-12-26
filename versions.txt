@@ -1,0 +1,10 @@
+# versions.txt - tool versions this repository was last tested with.
+# Format: tool  version  (checked by scripts/check_versions.sh)
+verilator       5.054   # Parts I and II also with 5.020
+iverilog        12.0
+yosys           0.72
+nextpnr         0.11.1
+apycula         0.32
+cocotb          2.1.0
+riscv-gcc       13.2.0  # riscv64-unknown-elf-gcc, Chapter 18
+vivado          2026.2  # not run for the book: see the README
