@@ -1,0 +1,14 @@
+// tangnano20k.cst - Project 5: clock, S1, six LEDs, one header pin.
+IO_LOC  "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "s1" 88;
+IO_PORT "s1" IO_TYPE=LVCMOS33;
+IO_LOC "led_n[0]" 15;
+IO_LOC "led_n[1]" 16;
+IO_LOC "led_n[2]" 17;
+IO_LOC "led_n[3]" 18;
+IO_LOC "led_n[4]" 19;
+IO_LOC "led_n[5]" 20;
+// Servo signal: replace <pin> with a free 3.3 V header pin.
+IO_LOC  "servo" <pin>;
+IO_PORT "servo" IO_TYPE=LVCMOS33 DRIVE=8;

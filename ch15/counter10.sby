@@ -1,0 +1,20 @@
+# counter10.sby - Chapter 15: a first proof, and a cover run.
+#   sby -f counter10.sby          runs both tasks
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+cover: mode cover
+depth 12
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal counter10.sv
+prep -top counter10
+
+[files]
+counter10.sv

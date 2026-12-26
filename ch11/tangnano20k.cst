@@ -1,0 +1,23 @@
+// tangnano20k.cst - Project 11: clock, S1, S2, LEDs and the HDMI socket.
+// The HDMI pins are differential pairs. nextpnr wants both pins of each
+// pair listed. Check them against Sipeed's schematic for your board.
+IO_LOC  "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "btn_s1" 88;
+IO_PORT "btn_s1" IO_TYPE=LVCMOS33;
+IO_LOC  "btn_s2" 87;
+IO_PORT "btn_s2" IO_TYPE=LVCMOS33;
+IO_LOC "led_n[0]" 15;
+IO_LOC "led_n[1]" 16;
+IO_LOC "led_n[2]" 17;
+IO_LOC "led_n[3]" 18;
+IO_LOC "led_n[4]" 19;
+IO_LOC "led_n[5]" 20;
+IO_LOC "tmds_clk_p"  33;
+IO_LOC "tmds_clk_n"  34;
+IO_LOC "tmds_d_p[0]" 35;
+IO_LOC "tmds_d_n[0]" 36;
+IO_LOC "tmds_d_p[1]" 37;
+IO_LOC "tmds_d_n[1]" 38;
+IO_LOC "tmds_d_p[2]" 39;
+IO_LOC "tmds_d_n[2]" 40;
